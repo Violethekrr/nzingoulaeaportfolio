@@ -62,6 +62,7 @@ const CV_FILES: Record<string, string> = {
   "geo": "/CV-Eddy-Nzingoula2.pdf",
   "hydro": "/CV-Eddy-Nzingoula3.pdf",
   "conduite-travaux": "/CV-Eddy-Nzingoula4.pdf",
+  "all": "/CV-Eddy-Nzingoula5.pdf",
 };
 
 function getCvDownloadUrl() {
