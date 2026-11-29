@@ -63,6 +63,11 @@ const CV_FILES: Record<string, string> = {
   "hydro": "/CV-Eddy-Nzingoula3.pdf",
   "conduite-travaux": "/CV-Eddy-Nzingoula4.pdf",
   "all": "/CV-Eddy-Nzingoula5.pdf",
+  "structure":"/CV_Eddy_Nzingoula_Calcul_de_Structures.pdf",
+  "conducteur":"/CV_Eddy_Nzingoula_Conducteur_de_Travaux.pdf",
+  "prix":"/CV_Eddy_Nzingoula_Etudes_de_Prix.pdf",
+  "geotechnique":"/CV_Eddy_Nzingoula_Ingenieur_Geotechnique.pdf",
+  "hydraulique":"/CV_Eddy_Nzingoula_Hydraulique.pdf",
 };
 
 function getCvDownloadUrl() {
